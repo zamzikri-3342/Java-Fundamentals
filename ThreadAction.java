@@ -3,7 +3,7 @@ import java.lang.*;
 public class ThreadAction {
 	
 	/*
-	 * define what action to perform when used an interface method ->
+	 *lamda : define what action to perform when used an interface method ->
 	 */
 	
 	public static void main (String[]args) {
